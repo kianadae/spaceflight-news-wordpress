@@ -1,0 +1,236 @@
+{
+    "key": "group_space_news_homepage",
+    "title": "Space News Homepage Settings",
+    "fields": [
+        {
+            "key": "field_hero_title",
+            "label": "Hero Title",
+            "name": "hero_title",
+            "type": "text",
+            "instructions": "Main headline for the hero section",
+            "required": 0,
+            "default_value": "Explore the Universe",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_hero_subtitle",
+            "label": "Hero Subtitle",
+            "name": "hero_subtitle",
+            "type": "textarea",
+            "instructions": "Supporting text under the hero title",
+            "required": 0,
+            "default_value": "Stay updated with the latest space exploration news and discoveries",
+            "placeholder": "",
+            "maxlength": "",
+            "rows": 3,
+            "new_lines": "br"
+        },
+        {
+            "key": "field_hero_cta_text",
+            "label": "Hero CTA Text",
+            "name": "hero_cta_text",
+            "type": "text",
+            "instructions": "Call-to-action button text",
+            "required": 0,
+            "default_value": "Explore News",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_hero_cta_link",
+            "label": "Hero CTA Link",
+            "name": "hero_cta_link",
+            "type": "url",
+            "instructions": "Where the CTA button links to",
+            "required": 0,
+            "default_value": "#featured-news",
+            "placeholder": ""
+        },
+        {
+            "key": "field_hero_image",
+            "label": "Hero Image",
+            "name": "hero_image",
+            "type": "image",
+            "instructions": "Optional image for hero section",
+            "required": 0,
+            "return_format": "url",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_featured_section_title",
+            "label": "Featured Section Title",
+            "name": "featured_section_title",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "default_value": "Featured Space News",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_featured_section_description",
+            "label": "Featured Section Description",
+            "name": "featured_section_description",
+            "type": "textarea",
+            "instructions": "",
+            "required": 0,
+            "default_value": "Discover the most exciting stories from space exploration",
+            "placeholder": "",
+            "maxlength": "",
+            "rows": 2,
+            "new_lines": "br"
+        },
+        {
+            "key": "field_news_feed_title",
+            "label": "News Feed Title",
+            "name": "news_feed_title",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "default_value": "Latest Space News",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_news_feed_posts_per_page",
+            "label": "Posts Per Page",
+            "name": "news_feed_posts_per_page",
+            "type": "number",
+            "instructions": "Number of articles to show per page",
+            "required": 0,
+            "default_value": 10,
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "min": 1,
+            "max": 50,
+            "step": 1
+        },
+        {
+            "key": "field_show_cta_section",
+            "label": "Show CTA Section",
+            "name": "show_cta_section",
+            "type": "true_false",
+            "instructions": "Display the call-to-action section at the bottom",
+            "required": 0,
+            "message": "",
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Yes",
+            "ui_off_text": "No"
+        },
+        {
+            "key": "field_cta_title",
+            "label": "CTA Title",
+            "name": "cta_title",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_show_cta_section",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "default_value": "Ready to Explore More?",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_cta_description",
+            "label": "CTA Description",
+            "name": "cta_description",
+            "type": "textarea",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_show_cta_section",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "default_value": "Subscribe to our newsletter for the latest space news delivered to your inbox",
+            "placeholder": "",
+            "maxlength": "",
+            "rows": 2,
+            "new_lines": "br"
+        },
+        {
+            "key": "field_cta_button_text",
+            "label": "CTA Button Text",
+            "name": "cta_button_text",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_show_cta_section",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "default_value": "Subscribe Now",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_cta_button_link",
+            "label": "CTA Button Link",
+            "name": "cta_button_link",
+            "type": "url",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_show_cta_section",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "default_value": "#",
+            "placeholder": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "template-space-news-home.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0
+}
