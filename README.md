@@ -1,3 +1,23 @@
+# Spaceflight News - WordPress Plugin & Theme
+
+> Submission for The Web Guys - WordPress Developer Test
+
+## 🚀 Live Demo
+**Demo Site:** https://your-demo-url.com  
+**Admin Access:** Contact for credentials
+
+## 📺 Quick Tour
+- Homepage with animated news feed
+- Admin panel with API configuration
+- Automatic news updates via WordPress Cron
+
+## 🛠️ Technologies
+- WordPress 5.8+
+- PHP 7.4+
+- Advanced Custom Fields
+- Spaceflight News API v4
+- JavaScript (AOS animations)
+
 # Spaceflight News WordPress Plugin & Theme Integration
 
 Complete WordPress solution for fetching and displaying spaceflight news from the Spaceflight News API.
